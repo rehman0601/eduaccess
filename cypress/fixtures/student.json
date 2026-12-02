@@ -1,0 +1,12 @@
+{
+  "validStudent": {
+    "email": "student@test.com",
+    "password": "Student123",
+    "name": "Aarav Sharma",
+    "rollNumber": "CS-2026-042"
+  },
+  "invalidStudent": {
+    "email": "wrong@test.com",
+    "password": "WrongPassword999"
+  }
+}

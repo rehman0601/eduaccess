@@ -1,0 +1,20 @@
+{
+  "name": "online-exam-stqa",
+  "version": "1.0.0",
+  "description": "Online Examination System with Cypress E2E Automation and Jira Defect Management (STQA Group Project)",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test": "start-server-and-test \"npm run dev\" http://127.0.0.1:5173 \"node scripts/run-cypress.js run --spec cypress/e2e/online_exam.cy.js\"",
+    "test:defects": "start-server-and-test \"npm run dev\" http://127.0.0.1:5173 \"node scripts/run-cypress.js run --spec cypress/e2e/defects_verification.cy.js\"",
+    "test:all": "start-server-and-test \"npm run dev\" http://127.0.0.1:5173 \"node scripts/run-cypress.js run\"",
+    "test:open": "start-server-and-test \"npm run dev\" http://127.0.0.1:5173 \"node scripts/run-cypress.js open\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "cypress": "^14.2.0",
+    "start-server-and-test": "^2.0.11"
+  }
+}
