@@ -12,7 +12,7 @@
 
 ## Project Structure
 ```text
-STQA-Mini-Project/
+eduaccess/
 ├── backend/
 │   ├── data/
 │   │   └── examData.js

@@ -10,7 +10,7 @@
 
 ## Pre-Demo Setup Checklist (Run Before Presenting)
 
-1. Open a terminal in the project root (`STQA-Mini-Project`) and start the app:
+1. Open a terminal in the project root (`eduaccess`) and start the app:
    ```bash
    npm run dev
    ```

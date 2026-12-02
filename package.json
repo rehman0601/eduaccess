@@ -1,5 +1,5 @@
 {
-  "name": "online-exam-stqa",
+  "name": "eduaccess",
   "version": "1.0.0",
   "description": "Online Examination System with Cypress E2E Automation and Jira Defect Management (STQA Group Project)",
   "private": true,
